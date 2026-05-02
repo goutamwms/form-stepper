@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+coverage/
+.vscode/
+.idea/
+uploads/
+*.tsbuildinfo
+frontend/node_modules/
+frontend/dist/
+backend/node_modules/
+backend/dist/
+IMPLEMENTATION.*
+Design/
+*.yml
